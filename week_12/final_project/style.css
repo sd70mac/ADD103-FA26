@@ -14,6 +14,8 @@
   --color-sidebar-border: #c8dac9;
   --color-content-background: white;
   --color-content-text: #444;
+  --color-link: #003b80;
+  --color-link-hover: #002b60;
   --color-code-background: #f0f0f0;
   --color-content-border: #eee;
   --color-card-background: rgb(24, 67, 239);
@@ -38,6 +40,15 @@ body {
   font-family: var(--font-body);
   background-color: var(--color-page-background);
   color: var(--color-page-text);
+}
+
+a {
+  color: var(--color-link);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--color-link-hover);
 }
 
 h1,h2,h3,h4,h5,h6 {
@@ -712,6 +723,8 @@ img {
     --color-sidebar-border: #4a4a4a;
     --color-content-background: #242424;
     --color-content-text: #dddddd;
+    --color-link: #8ab4f8;
+    --color-link-hover: #b6d4fe;
     --color-code-background: #343434;
     --color-content-border: #454545;
     --color-card-border: #555555;
@@ -734,6 +747,8 @@ img {
   --color-sidebar-border: #4a4a4a;
   --color-content-background: #242424;
   --color-content-text: #dddddd;
+  --color-link: #8ab4f8;
+  --color-link-hover: #b6d4fe;
   --color-code-background: #343434;
   --color-content-border: #454545;
   --color-card-background: rgb(24, 67, 239);
@@ -756,6 +771,8 @@ img {
   --color-sidebar-border: #c8dac9;
   --color-content-background: white;
   --color-content-text: #444;
+  --color-link: #003b80;
+  --color-link-hover: #002b60;
   --color-code-background: #f0f0f0;
   --color-content-border: #eee;
   --color-card-background: rgb(24, 67, 239);
