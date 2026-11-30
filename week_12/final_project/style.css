@@ -19,7 +19,9 @@
   --color-card-background: rgb(24, 67, 239);
   --color-card-border: #ddd;
   font-family: "Audiowide", sans-serif;
-  
+  --font-heading: 'Noto-Serif-Display', serif;
+  --font-body: 'Audiowide', sans-serif;
+
 }
 
 /* 
