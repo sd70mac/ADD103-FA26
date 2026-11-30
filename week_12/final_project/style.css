@@ -1,4 +1,8 @@
 :root {
+  /* IMPORT GOOGLE FONTS FIRST */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Noto+Serif+Display:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Audiowide:wght@400;500&display=swap');
+/*Noto+Serif+Display%7CAudiowide*/
   /*Asked Copilot to give me variable names for my color palette.*/
   --color-page-background: #edf09a;
   --color-page-text: #090136;
@@ -15,6 +19,7 @@
   --color-card-background: rgb(24, 67, 239);
   --color-card-border: #ddd;
   font-family: "Audiowide", sans-serif;
+  
 }
 
 /* 
