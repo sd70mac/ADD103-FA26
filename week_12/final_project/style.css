@@ -280,6 +280,10 @@ footer a,
   margin: 0;
 }
 
+.figure-caption {
+  color: var(--color-content-text);
+}
+
 /* Tablet - 2 columns */
 @media (min-width: 600px) {
     .photo-wall {
@@ -715,7 +719,7 @@ img {
 
   :root:not([data-theme="light"]) body.about-page {
     --color-page-text: #ffffff;
-    --color-card-background: #267c9c;
+    --color-card-background: #174e63;
   }
 }
 
@@ -738,7 +742,7 @@ img {
 
 :root[data-theme="dark"] body.about-page {
   --color-page-text: #ffffff;
-  --color-card-background: #267c9c;
+  --color-card-background: #174e63;
 }
 
 :root[data-theme="light"] {
